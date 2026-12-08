@@ -5,3 +5,6 @@ local.properties
 
 # Python cache
 __pycache__/
+
+# Собранные архивы комплекта (артефакт, не в git)
+intuition/*.zip
